@@ -7,14 +7,14 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'sans-serif'],
+            sans: ['Poppins', 'sans-serif'],
             serif: ['Playfair Display', 'serif'],
           },
           colors: {
@@ -50,7 +50,7 @@
 <body class="bg-estacion-dark text-white font-sans antialiased overflow-x-hidden selection:bg-estacion-purple selection:text-white">
 
   <!-- =====================================================================
-       1. CABECERA SUPERIOR (SOLO BADGE NUEVO PORTAL)
+1. CABECERA SUPERIOR (SOLO BADGE NUEVO PORTAL)
   ====================================================================== -->
   <header class="w-full border-b border-white/10 bg-[#11121B]/90 backdrop-blur-md sticky top-0 z-40">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-center sm:justify-end">
@@ -64,7 +64,7 @@
   <main class="bg-hero-glow overflow-x-hidden">
 
     <!-- =====================================================================
-         2. SECCIÓN HERO: ¿YA CONOCES SOMOS ESTACIÓN?
+2. SECCIÓN HERO: ¿YA CONOCES SOMOS ESTACIÓN?
     ====================================================================== -->
     <section id="somos-estacion" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 lg:pt-16 lg:pb-20 text-center">
       <div class="space-y-6 min-w-0 flex flex-col items-center">
@@ -122,7 +122,7 @@
     </div>
 
     <!-- =====================================================================
-         3. SECCIÓN CAMPAÑA COMERCIANTES: ESTRELLAS DE NAVIDAD
+3. SECCIÓN CAMPAÑA COMERCIANTES: ESTRELLAS DE NAVIDAD
     ====================================================================== -->
     <section id="estrellas-navidad" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
       <div class="text-center max-w-3xl mx-auto space-y-4">
@@ -141,13 +141,18 @@
           ¡Esta Navidad el esfuerzo de tu equipo tiene recompensa!
         </p>
 
-        <div class="mt-4 p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-white/10 text-slate-200 text-sm sm:text-base leading-relaxed">
-          El concurso funciona exclusivamente a través del <strong class="text-white underline decoration-estacion-limeBright decoration-2 underline-offset-4">registro de facturas</strong>. Cada compra que un cliente realice en tu local y que el equipo logre direccionar hacia nuestros <strong class="text-estacion-limeBright">Puntos de Información</strong> para ser registrada, suma directamente al marcador de tu tienda.
+        <div class="mt-4 p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-white/10 text-slate-200 text-sm sm:text-base leading-relaxed space-y-3">
+          <p>
+            El concurso funciona exclusivamente a través del <strong class="text-white underline decoration-estacion-limeBright decoration-2 underline-offset-4">registro de facturas</strong>. Cada compra que un cliente realice en tu local y que el equipo logre direccionar hacia nuestros <strong class="text-estacion-limeBright">Puntos de Información</strong> para ser registrada, suma directamente al marcador de tu tienda.
+          </p>
+          <p class="pt-3 border-t border-white/10 text-xs sm:text-sm text-slate-300">
+            El registro de estas facturas corresponde a la campaña navideña <a href="https://laestacioncentrocomercial.com/el-tesoro-de-santa" target="_blank" rel="noopener noreferrer" class="font-bold text-estacion-limeBright hover:underline inline-flex items-center gap-1">El Tesoro de Santa <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></a>.
+          </p>
         </div>
       </div>
 
       <!-- =====================================================================
-           4. LAS 3 TARJETAS BLANCAS DE CATEGORÍAS Y PREMIOS
+4. LAS 3 TARJETAS BLANCAS DE CATEGORÍAS Y PREMIOS
       ====================================================================== -->
       <div id="categorias" class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-6 lg:gap-8 items-stretch">
 
@@ -260,7 +265,7 @@
     </section>
 
     <!-- =====================================================================
-         5. SECCIÓN ¿CÓMO LO SORTEAREMOS? (PASO A PASO 1 AL 4)
+5. SECCIÓN ¿CÓMO LO SORTEAREMOS? (PASO A PASO 1 AL 4)
     ====================================================================== -->
     <section id="como-sortearemos" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
       <div class="rounded-3xl bg-[#1A1C29] border border-white/10 p-5 sm:p-8 lg:p-12 shadow-2xl">
@@ -339,19 +344,74 @@
 
         <!-- CTA de inscripción + Términos y condiciones -->
         <div class="mt-8 sm:mt-10 pt-6 sm:pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <button onclick="openModal('inscripcionModal')" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-gradient-to-r from-estacion-purple to-estacion-purpleDeep hover:opacity-95 text-white font-extrabold text-sm sm:text-base transition shadow-xl shadow-estacion-purple/30 cursor-pointer text-center">
+          <button type="button" onclick="togglePanel('inscripcionPanel')" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-gradient-to-r from-estacion-purple to-estacion-purpleDeep hover:opacity-95 text-white font-extrabold text-sm sm:text-base transition shadow-xl shadow-estacion-purple/30 cursor-pointer text-center">
             <i class="fa-solid fa-store mr-2"></i> Registrar participación de mi local
           </button>
 
-          <button onclick="openModal('terminosModal')" class="text-xs sm:text-sm font-semibold text-slate-300 hover:text-estacion-limeBright underline underline-offset-4 transition cursor-pointer text-center">
+          <button type="button" onclick="togglePanel('terminosPanel')" class="text-xs sm:text-sm font-semibold text-slate-300 hover:text-estacion-limeBright underline underline-offset-4 transition cursor-pointer text-center">
             Aplican términos y condiciones
           </button>
         </div>
+
+        <!-- PANEL DESPLEGABLE 1: INSCRIPCIÓN DE TIENDA (SIN SOMBREAR LA PANTALLA) -->
+        <div id="inscripcionPanel" class="hidden mt-6 rounded-2xl bg-[#232638] border border-estacion-purple/50 p-5 sm:p-7 relative">
+          <button type="button" onclick="closePanel('inscripcionPanel')" aria-label="Cerrar formulario" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">
+            <i class="fa-solid fa-xmark text-sm"></i>
+          </button>
+          <span class="text-xs font-bold uppercase tracking-wider text-estacion-limeBright">ESTRELLAS DE NAVIDAD</span>
+          <h3 class="text-xl sm:text-2xl font-black text-white mt-1">Inscribe tu tienda</h3>
+          <p class="text-xs sm:text-sm text-slate-300 mt-1">Confirma los datos de tu local para recibir el ranking semanal por WhatsApp.</p>
+
+          <form id="registroForm" onsubmit="handleRegistro(event)" class="mt-5 grid grid-cols-1 md:grid-cols-3 gap-4 items-end">
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-300 mb-1.5">Nombre de la Marca / Local</label>
+              <input type="text" required placeholder="Ej. Arturo Calle - Local 112" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-estacion-limeBright" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-300 mb-1.5">Categoría</label>
+              <select required class="w-full px-4 py-2.5 rounded-xl bg-[#1A1C29] border border-white/15 text-white text-sm focus:outline-none focus:border-estacion-limeBright">
+                <option value="departamentos">Tiendas por departamento ($2.000.000)</option>
+                <option value="comerciales" selected>Marcas Comerciales Retail, Salud y Belleza ($2.000.000)</option>
+                <option value="plazoleta">Plazoleta de comidas, Helados y Café ($1.000.000)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-300 mb-1.5">WhatsApp Administrador / Líder</label>
+              <input type="tel" required placeholder="Ej. 310 000 0000" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-estacion-limeBright" />
+            </div>
+            <div class="md:col-span-3 pt-1">
+              <button type="submit" class="w-full sm:w-auto px-7 py-3 rounded-xl bg-estacion-limeBright hover:bg-[#b5eb4c] text-[#14151F] font-extrabold text-sm transition cursor-pointer">
+                Confirmar participación
+              </button>
+            </div>
+          </form>
+
+          <div id="registroConfirm" class="hidden mt-4 p-4 rounded-2xl bg-estacion-limeBright/15 border border-estacion-limeBright text-center">
+            <p class="font-extrabold text-estacion-limeBright text-base">¡Local registrado con éxito!</p>
+            <p class="text-xs text-slate-200 mt-1">Ya estás sumando cada factura que tus clientes registren en Puntos de Información.</p>
+          </div>
+        </div>
+
+        <!-- PANEL DESPLEGABLE 2: TÉRMINOS Y CONDICIONES (SIN SOMBREAR LA PANTALLA) -->
+        <div id="terminosPanel" class="hidden mt-6 rounded-2xl bg-[#232638] border border-white/15 p-5 sm:p-7 relative">
+          <button type="button" onclick="closePanel('terminosPanel')" aria-label="Cerrar términos" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">
+            <i class="fa-solid fa-xmark text-sm"></i>
+          </button>
+          <span class="text-xs font-bold uppercase tracking-wider text-estacion-limeBright">BASES DEL CONCURSO</span>
+          <h3 class="text-xl sm:text-2xl font-black text-white mt-1">Términos y Condiciones</h3>
+          <ul class="mt-4 space-y-2.5 text-xs sm:text-sm text-slate-300 list-disc pl-5 leading-relaxed">
+            <li>Participan exclusivamente las marcas y locales activos de <strong class="text-white">La Estación Centro Comercial Ibagué</strong>.</li>
+            <li>El único criterio de clasificación al Top 10 por categoría es el <strong class="text-white">registro válido de facturas</strong> realizadas por compradores en los Puntos de Información durante la vigencia de la campaña navideña <strong class="text-white">El Tesoro de Santa</strong>.</li>
+            <li>De las 10 marcas finalistas por categoría se sorteará públicamente 1 marca ganadora.</li>
+            <li>La marca ganadora deberá certificar el listado oficial de trabajadores activos vinculados directamente al punto de venta de La Estación para realizar el sorteo individual de los bonos.</li>
+          </ul>
+        </div>
+
       </div>
     </section>
 
     <!-- =====================================================================
-         6. SECCIÓN FINAL: RESUELVE TU TRÁMITE (ENLACE A PORTAL LOCATARIOS)
+6. SECCIÓN FINAL: RESUELVE TU TRÁMITE (ENLACE A PORTAL LOCATARIOS)
     ====================================================================== -->
     <section id="resuelve-tramite" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
       <div class="rounded-3xl bg-gradient-to-br from-[#23263A] to-[#191B28] border border-white/15 p-6 sm:p-10 shadow-2xl relative overflow-hidden">
@@ -397,137 +457,52 @@
   </footer>
 
   <!-- =====================================================================
-       MODAL 1: DIRECTORIO PORTAL LOCATARIOS (ESCANEA Y RESUELVE TU TRÁMITE)
-  ====================================================================== -->
-  <div id="portalModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
-    <div class="bg-[#1D1F2E] border border-white/15 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
-      <button onclick="closeModal('portalModal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <span class="text-xs font-bold uppercase tracking-wider text-estacion-limeBright">PORTAL ALIADOS COMERCIALES</span>
-      <h3 class="text-2xl font-black text-white mt-1">Directorio Directo Administración</h3>
-      <p class="text-sm text-slate-300 mt-1">Resuelve tus trámites operativos y comerciales en un clic:</p>
-
-      <div class="mt-5 space-y-3">
-        <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between">
-          <div>
-            <p class="font-bold text-white text-sm">Mercadeo y Campañas</p>
-            <p class="text-xs text-slate-400">Kit navideño, Estrellas de Navidad y activaciones</p>
-          </div>
-          <span class="px-3 py-1 rounded-lg bg-estacion-purple/30 text-estacion-limeBright text-xs font-bold">Ext. 104</span>
-        </div>
-        <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between">
-          <div>
-            <p class="font-bold text-white text-sm">Operaciones y Mantenimiento</p>
-            <p class="text-xs text-slate-400">Permisos de ingreso, horarios y adecuaciones</p>
-          </div>
-          <span class="px-3 py-1 rounded-lg bg-estacion-purple/30 text-estacion-limeBright text-xs font-bold">Ext. 102</span>
-        </div>
-        <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between">
-          <div>
-            <p class="font-bold text-white text-sm">Puntos de Información y Tarjeta Regalo</p>
-            <p class="text-xs text-slate-400">Soporte datáfonos y registro de facturas</p>
-          </div>
-          <span class="px-3 py-1 rounded-lg bg-estacion-purple/30 text-estacion-limeBright text-xs font-bold">Ext. 101</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- =====================================================================
-       MODAL 2: INSCRIPCIÓN RÁPIDA DE LOCAL
-  ====================================================================== -->
-  <div id="inscripcionModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
-    <div class="bg-[#1D1F2E] border border-white/15 rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative">
-      <button onclick="closeModal('inscripcionModal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <span class="text-xs font-bold uppercase tracking-wider text-estacion-limeBright">ESTRELLAS DE NAVIDAD</span>
-      <h3 class="text-2xl font-black text-white mt-1">Inscribe tu tienda</h3>
-      <p class="text-sm text-slate-300 mt-1">Confirma los datos de tu local para recibir el ranking semanal por WhatsApp.</p>
-
-      <form id="registroForm" onsubmit="handleRegistro(event)" class="mt-5 space-y-4">
-        <div>
-          <label class="block text-xs font-bold uppercase text-slate-300 mb-1">Nombre de la Marca / Local</label>
-          <input type="text" required placeholder="Ej. Arturo Calle - Local 112" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-estacion-limeBright" />
-        </div>
-        <div>
-          <label class="block text-xs font-bold uppercase text-slate-300 mb-1">Categoría</label>
-          <select required class="w-full px-4 py-2.5 rounded-xl bg-[#272A3D] border border-white/15 text-white text-sm focus:outline-none focus:border-estacion-limeBright">
-            <option value="departamentos">Tiendas por departamento ($2.000.000)</option>
-            <option value="comerciales" selected>Marcas Comerciales Retail, Salud y Belleza ($2.000.000)</option>
-            <option value="plazoleta">Plazoleta de comidas, Helados y Café ($1.000.000)</option>
-          </select>
-        </div>
-        <div>
-          <label class="block text-xs font-bold uppercase text-slate-300 mb-1">WhatsApp Administrador / Líder</label>
-          <input type="tel" required placeholder="Ej. 310 000 0000" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-estacion-limeBright" />
-        </div>
-        <button type="submit" class="w-full py-3 rounded-xl bg-estacion-limeBright hover:bg-[#b5eb4c] text-[#14151F] font-extrabold text-sm transition cursor-pointer">
-          Confirmar participación
-        </button>
-      </form>
-      <div id="registroConfirm" class="hidden mt-5 p-4 rounded-2xl bg-estacion-limeBright/15 border border-estacion-limeBright text-center">
-        <p class="font-extrabold text-estacion-limeBright text-base">¡Local registrado con éxito!</p>
-        <p class="text-xs text-slate-200 mt-1">Ya estás sumando cada factura que tus clientes registren en Puntos de Información.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- =====================================================================
-       MODAL 3: TÉRMINOS Y CONDICIONES
-  ====================================================================== -->
-  <div id="terminosModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
-    <div class="bg-[#1D1F2E] border border-white/15 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
-      <button onclick="closeModal('terminosModal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <span class="text-xs font-bold uppercase tracking-wider text-estacion-limeBright">BASES DEL CONCURSO</span>
-      <h3 class="text-2xl font-black text-white mt-1">Términos y Condiciones</h3>
-      <ul class="mt-4 space-y-3 text-sm text-slate-300 list-disc pl-5 leading-relaxed">
-        <li>Participan exclusivamente las marcas y locales activos de <strong class="text-white">La Estación Centro Comercial Ibagué</strong>.</li>
-        <li>El único criterio de clasificación al Top 10 por categoría es el <strong class="text-white">registro válido de facturas</strong> realizadas por compradores en los Puntos de Información durante la vigencia de la campaña navideña.</li>
-        <li>De las 10 marcas finalistas por categoría se sorteará públicamente 1 marca ganadora.</li>
-        <li>La marca ganadora deberá certificar el listado oficial de trabajadores activos vinculados directamente al punto de venta de La Estación para realizar el sorteo individual de los bonos.</li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- =====================================================================
-       JAVASCRIPT DE INTERACCIÓN (MODALES Y REGISTRO)
+       JAVASCRIPT DE INTERACCIÓN Y AUTO-ALTURA PARA IFRAME
   ====================================================================== -->
   <script>
-    function openModal(id) {
-      const modal = document.getElementById(id);
-      if (modal) {
-        modal.classList.remove('hidden');
-        modal.classList.add('flex');
+    function notifyParentHeight() {
+      const height = Math.max(
+        document.body.scrollHeight,
+        document.documentElement.scrollHeight
+      );
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({ type: 'SOMOS_ESTACION_RESIZE', height: height }, '*');
       }
     }
 
-    function closeModal(id) {
-      const modal = document.getElementById(id);
-      if (modal) {
-        modal.classList.add('hidden');
-        modal.classList.remove('flex');
+    function togglePanel(id) {
+      const target = document.getElementById(id);
+      const otherId = id === 'inscripcionPanel' ? 'terminosPanel' : 'inscripcionPanel';
+      const other = document.getElementById(otherId);
+
+      if (other) other.classList.add('hidden');
+      if (target) {
+        target.classList.toggle('hidden');
+        if (!target.classList.contains('hidden')) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
       }
+      setTimeout(notifyParentHeight, 60);
+    }
+
+    function closePanel(id) {
+      const panel = document.getElementById(id);
+      if (panel) panel.classList.add('hidden');
+      setTimeout(notifyParentHeight, 60);
     }
 
     function handleRegistro(e) {
       e.preventDefault();
       document.getElementById('registroForm').classList.add('hidden');
       document.getElementById('registroConfirm').classList.remove('hidden');
+      setTimeout(notifyParentHeight, 60);
     }
 
-    // Cerrar modales al hacer clic fuera de la tarjeta
-    window.addEventListener('click', function (e) {
-      ['portalModal', 'inscripcionModal', 'terminosModal'].forEach(function (id) {
-        const modal = document.getElementById(id);
-        if (e.target === modal) {
-          closeModal(id);
-        }
-      });
-    });
+    window.addEventListener('load', notifyParentHeight);
+    window.addEventListener('resize', notifyParentHeight);
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(notifyParentHeight).observe(document.body);
+    }
   </script>
 </body>
 </html>
