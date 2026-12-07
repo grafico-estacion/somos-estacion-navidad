@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Somos Estación · Estrellas de Navidad | La Estación Centro Comercial Ibagué</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            estacion: {
+              dark: '#14151F',
+              card: '#1D1F2E',
+              purple: '#9E3FE4',
+              purpleDeep: '#7C2AE8',
+              lime: '#B5E61D',
+              limeBright: '#A3DB3B',
+              cyan: '#009FE3',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Efecto sutil de brillo navideño en el fondo oscuro */
+    .bg-hero-glow {
+      background-color: #14151F;
+      background-image:
+        radial-gradient(circle at 18% 20%, rgba(158, 63, 228, 0.18) 0%, transparent 42%),
+        radial-gradient(circle at 82% 35%, rgba(163, 219, 59, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 50% 85%, rgba(0, 159, 227, 0.10) 0%, transparent 50%);
+    }
+    .script-christmas {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body class="bg-estacion-dark text-white font-sans antialiased overflow-x-hidden selection:bg-estacion-purple selection:text-white">
+
+  <!-- =====================================================================
+       1. CABECERA SUPERIOR (SOLO BADGE NUEVO PORTAL)
+  ====================================================================== -->
+  <header class="w-full border-b border-white/10 bg-[#11121B]/90 backdrop-blur-md sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-center sm:justify-end">
+      <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-extrabold tracking-wider uppercase bg-estacion-purple/20 text-estacion-limeBright border border-estacion-purple/40">
+        <span class="w-2 h-2 rounded-full bg-estacion-limeBright animate-pulse"></span>
+        NUEVO PORTAL
+      </span>
+    </div>
+  </header>
+
+  <main class="bg-hero-glow overflow-x-hidden">
+
+    <!-- =====================================================================
+         2. SECCIÓN HERO: ¿YA CONOCES SOMOS ESTACIÓN?
+    ====================================================================== -->
+    <section id="somos-estacion" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-14 lg:pt-16 lg:pb-20 text-center">
+      <div class="space-y-6 min-w-0 flex flex-col items-center">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 max-w-full">
+          <span class="text-[11px] sm:text-xs font-bold tracking-[0.12em] uppercase text-estacion-limeBright break-words">
+            QUERIDO ALIADO COMERCIAL
+          </span>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5">
+          <!-- Isotipo Oficial Somos Estación -->
+          <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-[#1D1F2E] border border-white/10 flex items-center justify-center shrink-0 shadow-xl">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-11 h-11 sm:w-14 sm:h-14" fill="none">
+              <g stroke-width="58" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M 279.70 534.30 A 156.00 156.00 0 0 1 500.30 313.70 L 525.76 339.15 A 37.00 37.00 0 0 1 473.43 391.48 L 447.98 366.02 A 82.00 82.00 0 0 0 332.02 481.98 L 544.15 694.12 A 37.00 37.00 0 0 1 491.83 746.44 Z" stroke="#9E3FE4" />
+                <path d="M 744.30 534.30 A 156.00 156.00 0 0 0 523.70 313.70 L 498.24 339.15 A 37.00 37.00 0 0 0 550.57 391.48 L 576.02 366.02 A 82.00 82.00 0 0 1 691.98 481.98 L 479.85 694.12 A 37.00 37.00 0 0 0 532.17 746.44 Z" stroke="#A3DB3B" />
+                <path d="M 525.76 339.15 A 37.00 37.00 0 0 1 473.43 391.48 L 447.98 366.02" stroke="#9E3FE4" />
+                <path d="M 544.15 694.12 A 37.00 37.00 0 0 1 491.83 746.44" stroke="#9E3FE4" />
+              </g>
+            </svg>
+          </div>
+          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.08] break-words min-w-0 sm:text-left">
+            ¿YA CONOCES <br />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-estacion-purple via-[#c375ff] to-estacion-limeBright">
+              SOMOS ESTACIÓN?
+            </span>
+          </h1>
+        </div>
+
+        <p class="text-base sm:text-xl lg:text-2xl text-slate-200 max-w-2xl leading-relaxed break-words">
+          El programa que <strong class="text-white">conecta, escucha y premia</strong> a quienes hacen vivir nuestro centro comercial.
+        </p>
+
+        <!-- Los 3 Pilares en Píldoras -->
+        <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 pt-1">
+          <div class="flex items-center gap-2 px-4 py-2 rounded-xl bg-estacion-purple/20 border border-estacion-purple/50 text-white font-extrabold text-xs sm:text-sm tracking-wider uppercase">
+            <i class="fa-solid fa-ear-listen text-estacion-limeBright"></i>
+            <span>ESCUCHA</span>
+          </div>
+          <div class="flex items-center gap-2 px-4 py-2 rounded-xl bg-estacion-limeBright/15 border border-estacion-limeBright/50 text-white font-extrabold text-xs sm:text-sm tracking-wider uppercase">
+            <i class="fa-solid fa-rocket text-estacion-limeBright"></i>
+            <span>IMPULSO</span>
+          </div>
+          <div class="flex items-center gap-2 px-4 py-2 rounded-xl bg-estacion-cyan/15 border border-estacion-cyan/50 text-white font-extrabold text-xs sm:text-sm tracking-wider uppercase">
+            <i class="fa-solid fa-heart text-estacion-cyan"></i>
+            <span>BIENESTAR</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Separador decorativo -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="h-px bg-gradient-to-r from-transparent via-white/15 to-transparent"></div>
+    </div>
+
+    <!-- =====================================================================
+         3. SECCIÓN CAMPAÑA COMERCIANTES: ESTRELLAS DE NAVIDAD
+    ====================================================================== -->
+    <section id="estrellas-navidad" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+      <div class="text-center max-w-3xl mx-auto space-y-4">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-estacion-purple/25 border border-estacion-purple/50">
+          <i class="fa-solid fa-star text-estacion-limeBright text-xs"></i>
+          <span class="text-xs font-extrabold tracking-[0.16em] uppercase text-white">
+            CAMPAÑA COMERCIANTES
+          </span>
+        </div>
+
+        <h2 class="text-4xl sm:text-6xl font-black tracking-tight text-white leading-none">
+          Estrellas <span class="script-christmas font-normal text-estacion-limeBright">de navidad</span>
+        </h2>
+
+        <p class="text-lg sm:text-2xl font-bold text-estacion-limeBright pt-1">
+          ¡Esta Navidad el esfuerzo de tu equipo tiene recompensa!
+        </p>
+
+        <div class="mt-4 p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-white/10 text-slate-200 text-sm sm:text-base leading-relaxed">
+          El concurso funciona exclusivamente a través del <strong class="text-white underline decoration-estacion-limeBright decoration-2 underline-offset-4">registro de facturas</strong>. Cada compra que un cliente realice en tu local y que el equipo logre direccionar hacia nuestros <strong class="text-estacion-limeBright">Puntos de Información</strong> para ser registrada, suma directamente al marcador de tu tienda.
+        </div>
+      </div>
+
+      <!-- =====================================================================
+           4. LAS 3 TARJETAS BLANCAS DE CATEGORÍAS Y PREMIOS
+      ====================================================================== -->
+      <div id="categorias" class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-6 lg:gap-8 items-stretch">
+
+        <!-- CATEGORÍA 1: Tiendas por departamento -->
+        <article class="bg-white text-slate-900 rounded-3xl p-5 sm:p-6 shadow-2xl flex flex-col justify-between relative pt-9 transition-transform duration-300 hover:-translate-y-1 min-w-0">
+          <!-- Badge Superior Ícono Morado -->
+          <div class="w-14 h-14 rounded-2xl bg-estacion-purple text-white flex items-center justify-center text-2xl shadow-lg shadow-estacion-purple/30 mx-auto -mt-16 mb-3 shrink-0">
+            <i class="fa-solid fa-store"></i>
+          </div>
+
+          <div class="text-center min-w-0">
+            <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 leading-snug md:min-h-[64px] flex items-center justify-center break-words px-1">
+              Tiendas por departamento
+            </h3>
+
+            <!-- Caja de Premio con Borde Morado -->
+            <div class="mt-4 rounded-2xl border-2 border-estacion-purple bg-purple-50/40 px-3 py-4 overflow-hidden">
+              <p class="text-2xl sm:text-3xl lg:text-[32px] font-black text-estacion-purpleDeep tracking-tight leading-none break-words">
+                $2.000.000
+              </p>
+              <p class="text-xs sm:text-sm font-bold text-slate-700 mt-1.5 break-words">
+                Bono principal: Efectivo para equipo
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-slate-200 space-y-2.5 text-xs sm:text-sm text-slate-700 min-w-0">
+            <p class="flex items-start gap-2.5 break-words">
+              <i class="fa-solid fa-car text-estacion-purple mt-1 shrink-0"></i>
+              <span><strong class="text-slate-900">Movilidad:</strong> 1 bono de estacionamiento válido por 6 meses.</span>
+            </p>
+            <p class="flex items-start gap-2.5 break-words">
+              <i class="fa-solid fa-gift text-estacion-purple mt-1 shrink-0"></i>
+              <span><strong class="text-slate-900">Sorpresa:</strong> Bonos de marcas aliadas</span>
+            </p>
+          </div>
+        </article>
+
+        <!-- CATEGORÍA 2: Marcas Comerciales Retail, Salud y Belleza (Locales e islas) -->
+        <article class="bg-white text-slate-900 rounded-3xl p-5 sm:p-6 shadow-2xl flex flex-col justify-between relative pt-9 transition-transform duration-300 hover:-translate-y-1 min-w-0">
+          <!-- Badge Superior Ícono Verde Lima -->
+          <div class="w-14 h-14 rounded-2xl bg-estacion-limeBright text-[#14151F] flex items-center justify-center text-2xl shadow-lg shadow-estacion-limeBright/30 mx-auto -mt-16 mb-3 shrink-0">
+            <i class="fa-solid fa-bag-shopping"></i>
+          </div>
+
+          <div class="text-center min-w-0">
+            <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 leading-snug md:min-h-[64px] flex items-center justify-center break-words px-1">
+              Marcas Comerciales Retail, Salud y Belleza (Locales e islas)
+            </h3>
+
+            <!-- Caja de Premio con Borde Verde Lima -->
+            <div class="mt-4 rounded-2xl border-2 border-estacion-limeBright bg-lime-50/50 px-3 py-4 overflow-hidden">
+              <p class="text-2xl sm:text-3xl lg:text-[32px] font-black text-[#65960D] tracking-tight leading-none break-words">
+                $2.000.000
+              </p>
+              <p class="text-xs sm:text-sm font-bold text-slate-700 mt-1.5 break-words">
+                Bono principal: Efectivo para equipo
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-slate-200 space-y-2.5 text-xs sm:text-sm text-slate-700 min-w-0">
+            <p class="flex items-start gap-2.5 break-words">
+              <i class="fa-solid fa-car text-[#65960D] mt-1 shrink-0"></i>
+              <span><strong class="text-slate-900">Movilidad:</strong> 1 bono de estacionamiento</span>
+            </p>
+            <p class="flex items-start gap-2.5 break-words">
+              <i class="fa-solid fa-gift text-[#65960D] mt-1 shrink-0"></i>
+              <span><strong class="text-slate-900">Sorpresa:</strong> Bonos de marcas aliadas</span>
+            </p>
+          </div>
+        </article>
+
+        <!-- CATEGORÍA 3: Plazoleta de comidas, Helados y Café -->
+        <article class="bg-white text-slate-900 rounded-3xl p-5 sm:p-6 shadow-2xl flex flex-col justify-between relative pt-9 transition-transform duration-300 hover:-translate-y-1 min-w-0">
+          <!-- Badge Superior Ícono Azul -->
+          <div class="w-14 h-14 rounded-2xl bg-estacion-cyan text-white flex items-center justify-center text-2xl shadow-lg shadow-estacion-cyan/30 mx-auto -mt-16 mb-3 shrink-0">
+            <i class="fa-solid fa-utensils"></i>
+          </div>
+
+          <div class="text-center min-w-0">
+            <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 leading-snug md:min-h-[64px] flex items-center justify-center break-words px-1">
+              Plazoleta de comidas, Helados y Café
+            </h3>
+
+            <!-- Caja de Premio con Borde Azul -->
+            <div class="mt-4 rounded-2xl border-2 border-estacion-cyan bg-sky-50/50 px-3 py-4 overflow-hidden">
+              <p class="text-2xl sm:text-3xl lg:text-[32px] font-black text-estacion-cyan tracking-tight leading-none break-words">
+                $1.000.000
+              </p>
+              <p class="text-xs sm:text-sm font-bold text-slate-700 mt-1.5 break-words">
+                Bono principal: Efectivo para equipo
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-slate-200 space-y-2.5 text-xs sm:text-sm text-slate-700 min-w-0">
+            <p class="flex items-start gap-2.5 break-words">
+              <i class="fa-solid fa-car text-estacion-cyan mt-1 shrink-0"></i>
+              <span><strong class="text-slate-900">Movilidad:</strong> 1 bono de estacionamiento</span>
+            </p>
+            <p class="flex items-start gap-2.5 break-words">
+              <i class="fa-solid fa-gift text-estacion-cyan mt-1 shrink-0"></i>
+              <span><strong class="text-slate-900">Sorpresa:</strong> Bonos de marcas aliadas</span>
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. SECCIÓN ¿CÓMO LO SORTEAREMOS? (PASO A PASO 1 AL 4)
+    ====================================================================== -->
+    <section id="como-sortearemos" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+      <div class="rounded-3xl bg-[#1A1C29] border border-white/10 p-5 sm:p-8 lg:p-12 shadow-2xl">
+        <div class="text-center mb-8 sm:mb-10">
+          <span class="text-xs font-extrabold tracking-[0.16em] uppercase text-estacion-limeBright">
+            MECÁNICA OFICIAL DEL CONCURSO
+          </span>
+          <h2 class="text-2xl sm:text-4xl font-black text-white mt-2 break-words">
+            ¿Cómo lo sortearemos?
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+          
+          <!-- Paso 1 -->
+          <div class="rounded-2xl bg-[#232638] border border-white/10 p-5 sm:p-6 flex items-start gap-3.5 sm:gap-4 hover:border-estacion-purple/60 transition min-w-0">
+            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-estacion-purple text-white font-black text-base sm:text-lg flex items-center justify-center shrink-0 shadow-lg shadow-estacion-purple/30">
+              1
+            </div>
+            <div class="min-w-0 flex-1">
+              <h3 class="text-base sm:text-lg font-extrabold text-white break-words">
+                Paso 1 — Clasificación al Top 10
+              </h3>
+              <p class="text-sm text-slate-300 mt-1.5 leading-relaxed break-words">
+                Las <strong class="text-white">10 marcas con más facturas registradas</strong> por categoría pasan a la final (30 finalistas).
+              </p>
+            </div>
+          </div>
+
+          <!-- Paso 2 -->
+          <div class="rounded-2xl bg-[#232638] border border-white/10 p-5 sm:p-6 flex items-start gap-3.5 sm:gap-4 hover:border-estacion-limeBright/60 transition min-w-0">
+            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-estacion-limeBright text-[#14151F] font-black text-base sm:text-lg flex items-center justify-center shrink-0 shadow-lg shadow-estacion-limeBright/25">
+              2
+            </div>
+            <div class="min-w-0 flex-1">
+              <h3 class="text-base sm:text-lg font-extrabold text-white break-words">
+                Paso 2 — Sorteo de la Marca Ganadora
+              </h3>
+              <p class="text-sm text-slate-300 mt-1.5 leading-relaxed break-words">
+                Sorteamos públicamente <strong class="text-white">1 marca ganadora</strong> entre las 10 finalistas de cada categoría.
+              </p>
+            </div>
+          </div>
+
+          <!-- Paso 3 -->
+          <div class="rounded-2xl bg-[#232638] border border-white/10 p-5 sm:p-6 flex items-start gap-3.5 sm:gap-4 hover:border-estacion-purple/60 transition min-w-0">
+            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-estacion-purple text-white font-black text-base sm:text-lg flex items-center justify-center shrink-0 shadow-lg shadow-estacion-purple/30">
+              3
+            </div>
+            <div class="min-w-0 flex-1">
+              <h3 class="text-base sm:text-lg font-extrabold text-white break-words">
+                Paso 3 — Listado del Equipo en Tienda
+              </h3>
+              <p class="text-sm text-slate-300 mt-1.5 leading-relaxed break-words">
+                Cada marca ganadora entrega la <strong class="text-white">lista oficial de sus trabajadores activos</strong> en La Estación.
+              </p>
+            </div>
+          </div>
+
+          <!-- Paso 4 -->
+          <div class="rounded-2xl bg-[#232638] border border-white/10 p-5 sm:p-6 flex items-start gap-3.5 sm:gap-4 hover:border-estacion-limeBright/60 transition min-w-0">
+            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-estacion-limeBright text-[#14151F] font-black text-base sm:text-lg flex items-center justify-center shrink-0 shadow-lg shadow-estacion-limeBright/25">
+              4
+            </div>
+            <div class="min-w-0 flex-1">
+              <h3 class="text-base sm:text-lg font-extrabold text-white break-words">
+                Paso 4 — ¡El premio va directo al equipo!
+              </h3>
+              <p class="text-sm text-slate-300 mt-1.5 leading-relaxed break-words">
+                Sorteamos el <strong class="text-estacion-limeBright">bono en efectivo ($2M o $1M)</strong>, estacionamiento y bonos de marcas entre el personal.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- CTA de inscripción + Términos y condiciones -->
+        <div class="mt-8 sm:mt-10 pt-6 sm:pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <button onclick="openModal('inscripcionModal')" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-gradient-to-r from-estacion-purple to-estacion-purpleDeep hover:opacity-95 text-white font-extrabold text-sm sm:text-base transition shadow-xl shadow-estacion-purple/30 cursor-pointer text-center">
+            <i class="fa-solid fa-store mr-2"></i> Registrar participación de mi local
+          </button>
+
+          <button onclick="openModal('terminosModal')" class="text-xs sm:text-sm font-semibold text-slate-300 hover:text-estacion-limeBright underline underline-offset-4 transition cursor-pointer text-center">
+            Aplican términos y condiciones
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. SECCIÓN FINAL: RESUELVE TU TRÁMITE (ENLACE A PORTAL LOCATARIOS)
+    ====================================================================== -->
+    <section id="resuelve-tramite" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+      <div class="rounded-3xl bg-gradient-to-br from-[#23263A] to-[#191B28] border border-white/15 p-6 sm:p-10 shadow-2xl relative overflow-hidden">
+        <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-estacion-purple/20 blur-3xl pointer-events-none"></div>
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+          <div class="space-y-2.5 max-w-xl min-w-0">
+            <span class="inline-block px-3 py-1 rounded-md bg-estacion-limeBright/20 text-estacion-limeBright text-[11px] font-bold uppercase tracking-wider">
+              ESPECTACULAR · ATENCIÓN ÁGIL
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-black text-white leading-tight uppercase break-words">
+              RESUELVE TU TRÁMITE
+            </h2>
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed break-words">
+              Todos los contactos y solicitudes de la administración directamente en tu celular.
+            </p>
+          </div>
+          <div class="shrink-0">
+            <a href="https://laestacioncentrocomercial.com/portal-locatarios" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-estacion-purple hover:bg-estacion-purpleDeep text-white font-extrabold text-sm sm:text-base transition shadow-xl shadow-estacion-purple/30 whitespace-nowrap">
+              <span>Ir al Portal Locatarios</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       FOOTER INSTITUCIONAL
+  ====================================================================== -->
+  <footer class="border-t border-white/10 bg-[#0F1018] py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-400">
+      <div class="flex items-center gap-3">
+        <span class="font-extrabold text-white">Somos Estación</span>
+        <span>·</span>
+        <span>Escucha · Impulso · Bienestar</span>
+      </div>
+      <div>
+        La Estación Centro Comercial · Ibagué, Tolima
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL 1: DIRECTORIO PORTAL LOCATARIOS (ESCANEA Y RESUELVE TU TRÁMITE)
+  ====================================================================== -->
+  <div id="portalModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="bg-[#1D1F2E] border border-white/15 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
+      <button onclick="closeModal('portalModal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="text-xs font-bold uppercase tracking-wider text-estacion-limeBright">PORTAL ALIADOS COMERCIALES</span>
+      <h3 class="text-2xl font-black text-white mt-1">Directorio Directo Administración</h3>
+      <p class="text-sm text-slate-300 mt-1">Resuelve tus trámites operativos y comerciales en un clic:</p>
+
+      <div class="mt-5 space-y-3">
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between">
+          <div>
+            <p class="font-bold text-white text-sm">Mercadeo y Campañas</p>
+            <p class="text-xs text-slate-400">Kit navideño, Estrellas de Navidad y activaciones</p>
+          </div>
+          <span class="px-3 py-1 rounded-lg bg-estacion-purple/30 text-estacion-limeBright text-xs font-bold">Ext. 104</span>
+        </div>
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between">
+          <div>
+            <p class="font-bold text-white text-sm">Operaciones y Mantenimiento</p>
+            <p class="text-xs text-slate-400">Permisos de ingreso, horarios y adecuaciones</p>
+          </div>
+          <span class="px-3 py-1 rounded-lg bg-estacion-purple/30 text-estacion-limeBright text-xs font-bold">Ext. 102</span>
+        </div>
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between">
+          <div>
+            <p class="font-bold text-white text-sm">Puntos de Información y Tarjeta Regalo</p>
+            <p class="text-xs text-slate-400">Soporte datáfonos y registro de facturas</p>
+          </div>
+          <span class="px-3 py-1 rounded-lg bg-estacion-purple/30 text-estacion-limeBright text-xs font-bold">Ext. 101</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 2: INSCRIPCIÓN RÁPIDA DE LOCAL
+  ====================================================================== -->
+  <div id="inscripcionModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="bg-[#1D1F2E] border border-white/15 rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative">
+      <button onclick="closeModal('inscripcionModal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="text-xs font-bold uppercase tracking-wider text-estacion-limeBright">ESTRELLAS DE NAVIDAD</span>
+      <h3 class="text-2xl font-black text-white mt-1">Inscribe tu tienda</h3>
+      <p class="text-sm text-slate-300 mt-1">Confirma los datos de tu local para recibir el ranking semanal por WhatsApp.</p>
+
+      <form id="registroForm" onsubmit="handleRegistro(event)" class="mt-5 space-y-4">
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-300 mb-1">Nombre de la Marca / Local</label>
+          <input type="text" required placeholder="Ej. Arturo Calle - Local 112" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-estacion-limeBright" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-300 mb-1">Categoría</label>
+          <select required class="w-full px-4 py-2.5 rounded-xl bg-[#272A3D] border border-white/15 text-white text-sm focus:outline-none focus:border-estacion-limeBright">
+            <option value="departamentos">Tiendas por departamento ($2.000.000)</option>
+            <option value="comerciales" selected>Marcas Comerciales Retail, Salud y Belleza ($2.000.000)</option>
+            <option value="plazoleta">Plazoleta de comidas, Helados y Café ($1.000.000)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-300 mb-1">WhatsApp Administrador / Líder</label>
+          <input type="tel" required placeholder="Ej. 310 000 0000" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-estacion-limeBright" />
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl bg-estacion-limeBright hover:bg-[#b5eb4c] text-[#14151F] font-extrabold text-sm transition cursor-pointer">
+          Confirmar participación
+        </button>
+      </form>
+      <div id="registroConfirm" class="hidden mt-5 p-4 rounded-2xl bg-estacion-limeBright/15 border border-estacion-limeBright text-center">
+        <p class="font-extrabold text-estacion-limeBright text-base">¡Local registrado con éxito!</p>
+        <p class="text-xs text-slate-200 mt-1">Ya estás sumando cada factura que tus clientes registren en Puntos de Información.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 3: TÉRMINOS Y CONDICIONES
+  ====================================================================== -->
+  <div id="terminosModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="bg-[#1D1F2E] border border-white/15 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
+      <button onclick="closeModal('terminosModal')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="text-xs font-bold uppercase tracking-wider text-estacion-limeBright">BASES DEL CONCURSO</span>
+      <h3 class="text-2xl font-black text-white mt-1">Términos y Condiciones</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-300 list-disc pl-5 leading-relaxed">
+        <li>Participan exclusivamente las marcas y locales activos de <strong class="text-white">La Estación Centro Comercial Ibagué</strong>.</li>
+        <li>El único criterio de clasificación al Top 10 por categoría es el <strong class="text-white">registro válido de facturas</strong> realizadas por compradores en los Puntos de Información durante la vigencia de la campaña navideña.</li>
+        <li>De las 10 marcas finalistas por categoría se sorteará públicamente 1 marca ganadora.</li>
+        <li>La marca ganadora deberá certificar el listado oficial de trabajadores activos vinculados directamente al punto de venta de La Estación para realizar el sorteo individual de los bonos.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT DE INTERACCIÓN (MODALES Y REGISTRO)
+  ====================================================================== -->
+  <script>
+    function openModal(id) {
+      const modal = document.getElementById(id);
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+    }
+
+    function closeModal(id) {
+      const modal = document.getElementById(id);
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    function handleRegistro(e) {
+      e.preventDefault();
+      document.getElementById('registroForm').classList.add('hidden');
+      document.getElementById('registroConfirm').classList.remove('hidden');
+    }
+
+    // Cerrar modales al hacer clic fuera de la tarjeta
+    window.addEventListener('click', function (e) {
+      ['portalModal', 'inscripcionModal', 'terminosModal'].forEach(function (id) {
+        const modal = document.getElementById(id);
+        if (e.target === modal) {
+          closeModal(id);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
